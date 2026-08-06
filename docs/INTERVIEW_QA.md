@@ -24,4 +24,4 @@ CRDTs. `merge` being commutative, associative, and idempotent is exactly what th
 
 ### "How does it fit your portfolio?"
 It's my system-design / distributed-systems piece and my first Rust project — deliberately chosen to back
-the "polyglot" claim with real, tested code rather than an assertion (`#52`).
+the "polyglot" claim with real, tested code rather than an assertion .
